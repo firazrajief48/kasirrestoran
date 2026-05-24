@@ -1,0 +1,11 @@
+# Konfigurasi Database (jika ada file config yang menyimpan password database)
+config.php
+kasir_restoran.sql
+# Atau file apapun yang menyimpan password database Anda
+
+# File OS
+.DS_Store
+Thumbs.db
+
+# Log
+*.log
